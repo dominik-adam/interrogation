@@ -1,0 +1,16 @@
+{
+  "slug": "interrogation",
+  "title": "interrogation",
+  "tagline": "Noir detective game with AI suspects running in your browser",
+  "status": "planned",
+  "stack": [
+    "TypeScript",
+    "Three.js",
+    "WebLLM"
+  ],
+  "demo_url": "https://game.dominikadam.sk",
+  "repo_url": "https://github.com/dominik-adam/interrogation",
+  "status_key": "interrogation",
+  "headline_metric": null,
+  "order": 30
+}
